@@ -46,8 +46,9 @@ caisse claire et une note pincée dans la plaque.
 
 ## Limites connues
 
-- Jamais écoutée dans un hôte à ce jour : les réglages d'origine et les points de départ sont des
-  choix chiffrés, à corriger à l'oreille.
+- Les réglages d'origine et les points de départ sont des choix chiffrés, écoutés ensuite dans
+  Bitwig Studio sur une voix chantée : des points de départ, à régler à l'oreille pour chaque
+  morceau.
 - La queue est un peu moins lisse qu'un bruit idéal (pics de résonance 5 dB au-dessus) ; le
   mouvement l'adoucit.
 - La plaque est excitée par le milieu du signal : la position stéréo de la source ne se retrouve

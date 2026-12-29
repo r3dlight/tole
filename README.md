@@ -45,8 +45,8 @@ snare and a plucked note into the plate.
 
 ## Known limits
 
-- Never listened to in a host so far: the defaults and the starting points are figures chosen on
-  paper, to be corrected by ear.
+- The defaults and the starting points are figures chosen on paper, then listened to in Bitwig
+  Studio on a sung voice: starting points, to be set by ear for each song.
 - The tail is a little less even than ideal noise (resonance peaks 5 dB higher); the movement
   smooths it.
 - The plate is driven by the middle of the signal: the stereo place of the source is not found in
